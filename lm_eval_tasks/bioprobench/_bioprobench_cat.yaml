@@ -1,0 +1,11 @@
+group: bioprobench_cat
+task:
+  - bioprobench_ord
+  - bioprobench_pqa
+  - bioprobench_err
+aggregate_metric_list:
+  - metric: acc
+    weight_by_size: True
+  - metric: acc_norm
+metadata:
+  version: 1
